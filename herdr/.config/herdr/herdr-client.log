@@ -2,3 +2,29 @@
 2026-08-31T16:18:33.918046Z  INFO herdr::client: connecting to server path=/Users/takuyahirata/.config/herdr/herdr-client.sock
 2026-08-31T16:18:34.118858Z  INFO herdr::client: handshake succeeded version=20 encoding=SemanticFrame
 2026-08-31T16:20:25.218510Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=28402
+2026-11-04T10:10:07.385199Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=55878
+2026-11-04T10:10:07.385342Z  INFO herdr::client: connecting to server path=/Users/takuyahirata/.config/herdr/herdr-client.sock
+2026-11-04T10:10:07.587319Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-04T10:10:31.398661Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-11-04T10:19:35.243688Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=55878
+2026-11-05T03:39:02.375961Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:39:02.376123Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_tab = "prefix+1...9"; disabling binding
+2026-11-05T03:39:02.376128Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_workspace = "prefix+shift+1...9"; disabling binding
+2026-11-05T03:39:02.376240Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:39:02.376298Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_tab = "prefix+1...9"; disabling binding
+2026-11-05T03:39:02.376304Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_workspace = "prefix+shift+1...9"; disabling binding
+2026-11-05T03:39:02.377105Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=18462
+2026-11-05T03:39:02.377119Z  INFO herdr::client: connecting to server path=/Users/takuyahirata/.config/herdr/herdr-client.sock
+2026-11-05T03:39:02.600288Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-05T03:39:02.603552Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:39:02.603570Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_tab = "prefix+1...9"; disabling binding
+2026-11-05T03:39:02.603575Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_workspace = "prefix+shift+1...9"; disabling binding
+2026-11-05T03:39:44.579510Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:39:44.579540Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_tab = "prefix+1...9"; disabling binding
+2026-11-05T03:39:44.579547Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_workspace = "prefix+shift+1...9"; disabling binding
+2026-11-05T03:39:44.579629Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:39:44.579641Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_tab = "prefix+1...9"; disabling binding
+2026-11-05T03:39:44.579646Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_workspace = "prefix+shift+1...9"; disabling binding
+2026-11-05T03:41:12.768136Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:41:12.768256Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T04:02:15.342178Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=18462

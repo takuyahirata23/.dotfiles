@@ -31,3 +31,157 @@
 2026-08-31T16:20:25.357147Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 1, signal: None }"
 2026-08-31T16:20:25.378079Z  INFO herdr::pane: pane session terminated pane=1 pid=28436 signal=Hangup
 2026-08-31T16:20:25.379328Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=28403
+2026-11-04T10:10:07.279958Z  INFO herdr::server::headless::bootstrap: server using persistent user service context
+2026-11-04T10:10:07.280277Z  INFO herdr::platform::macos: raised server file descriptor soft limit previous=256 target=8192
+2026-11-04T10:10:07.280571Z  INFO herdr::api::server: api server listening path=/Users/takuyahirata/.config/herdr/herdr.sock
+2026-11-04T10:10:07.282015Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-04T10:10:07.284448Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=55880
+2026-11-04T10:10:07.284747Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-04T10:10:07.286200Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=55881
+2026-11-04T10:10:07.286313Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=1
+2026-11-04T10:10:07.286395Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-11-04T10:10:07.332376Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-04T10:10:07.334107Z  INFO herdr::server::headless::bootstrap: restored session already has workspaces; ignoring startup cwd cwd=/Users/takuyahirata/work/walkport
+2026-11-04T10:10:07.334340Z  INFO herdr::server::headless: client protocol socket listening path=/Users/takuyahirata/.config/herdr/herdr-client.sock
+2026-11-04T10:10:07.334390Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/Users/takuyahirata/.config/herdr/herdr.sock client_socket=/Users/takuyahirata/.config/herdr/herdr-client.sock
+2026-11-04T10:10:07.334630Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=55879
+2026-11-04T10:10:07.587311Z  INFO herdr::server::headless: client connected client_id=2 cols=144 rows=57 cell_width_px=16 cell_height_px=35 surface_active=true render_encoding=SemanticFrame
+2026-11-04T10:10:21.710486Z  INFO herdr::logging: integration action finished event="integration.action" subsystem="integration" outcome="ok" action="install" target="claude"
+2026-11-04T10:10:59.545930Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=57 cols=188 scrollback_limit_bytes=10000000
+2026-11-04T10:10:59.553238Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=56447
+2026-11-04T10:10:59.553575Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t3"
+2026-11-04T10:10:59.553595Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t3"
+2026-11-04T10:11:04.571327Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json backup_path=/Users/takuyahirata/.config/herdr/session-snapshots/session-000000000000000000001793787064559776000-55879-0.json
+2026-11-04T10:11:04.582556Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-04T10:11:17.188746Z  INFO herdr::pane: agent changed pane=3 previous_agent=None agent=Some(Claude) process=claude pgid=Some(56571)
+2026-11-04T10:11:25.190409Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-04T10:11:29.721176Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-11-04T10:11:29.721279Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-11-04T10:11:34.733632Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-04T10:11:46.840598Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-11-04T10:11:46.840955Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-11-04T10:11:51.857602Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-04T10:12:29.989829Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t3"
+2026-11-04T10:12:29.990607Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t3"
+2026-11-04T10:12:35.003717Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-04T10:19:14.466413Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-11-04T10:19:14.467374Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-11-04T10:19:19.483210Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-04T10:19:20.771927Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t3"
+2026-11-04T10:19:20.772041Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t3"
+2026-11-04T10:19:23.014862Z  INFO herdr::pane: agent changed pane=3 previous_agent=Some(Claude) agent=None pgid=Some(56447)
+2026-11-04T10:19:24.309483Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-11-04T10:19:24.309594Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-11-04T10:19:29.326158Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-04T10:19:35.242301Z  INFO herdr::server::headless::lifecycle: server shutdown initiated reason=server.stop request from pid 60883 (herdr), parent pid 55881 (zsh)
+2026-11-04T10:19:35.296660Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-11-04T10:19:35.363201Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-04T10:19:35.363236Z  INFO herdr::server::headless: headless server exiting
+2026-11-04T10:19:35.364350Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 1, signal: None }"
+2026-11-04T10:19:35.388605Z  INFO herdr::pane: pane session terminated pane=1 pid=55880 signal=Hangup
+2026-11-04T10:19:35.389684Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 1, signal: None }"
+2026-11-04T10:19:35.413991Z  INFO herdr::pane: pane session terminated pane=2 pid=55881 signal=Hangup
+2026-11-04T10:19:35.415222Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 1, signal: None }"
+2026-11-04T10:19:35.437194Z  INFO herdr::pane: pane session terminated pane=3 pid=56447 signal=Hangup
+2026-11-04T10:19:35.437946Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=55879
+2026-11-05T03:39:02.278635Z  INFO herdr::server::headless::bootstrap: server using persistent user service context
+2026-11-05T03:39:02.279473Z  INFO herdr::platform::macos: raised server file descriptor soft limit previous=256 target=8192
+2026-11-05T03:39:02.279651Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:39:02.279665Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_tab = "prefix+1...9"; disabling binding
+2026-11-05T03:39:02.279670Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_workspace = "prefix+shift+1...9"; disabling binding
+2026-11-05T03:39:02.280164Z  INFO herdr::api::server: api server listening path=/Users/takuyahirata/.config/herdr/herdr.sock
+2026-11-05T03:39:02.282270Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:39:02.282286Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_tab = "prefix+1...9"; disabling binding
+2026-11-05T03:39:02.282291Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_workspace = "prefix+shift+1...9"; disabling binding
+2026-11-05T03:39:02.286074Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-05T03:39:02.290297Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=18464
+2026-11-05T03:39:02.291001Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-05T03:39:02.292627Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=18465
+2026-11-05T03:39:02.292743Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-05T03:39:02.294372Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=18466
+2026-11-05T03:39:02.294477Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=1
+2026-11-05T03:39:02.295049Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-11-05T03:39:02.325712Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:39:02.325734Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_tab = "prefix+1...9"; disabling binding
+2026-11-05T03:39:02.325738Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_workspace = "prefix+shift+1...9"; disabling binding
+2026-11-05T03:39:02.343514Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:39:02.343516Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-05T03:39:02.343533Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_tab = "prefix+1...9"; disabling binding
+2026-11-05T03:39:02.343559Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_workspace = "prefix+shift+1...9"; disabling binding
+2026-11-05T03:39:02.343626Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:39:02.343636Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_tab = "prefix+1...9"; disabling binding
+2026-11-05T03:39:02.343640Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_workspace = "prefix+shift+1...9"; disabling binding
+2026-11-05T03:39:02.344065Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:39:02.344075Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_tab = "prefix+1...9"; disabling binding
+2026-11-05T03:39:02.344079Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_workspace = "prefix+shift+1...9"; disabling binding
+2026-11-05T03:39:02.344889Z  INFO herdr::server::headless::bootstrap: restored session already has workspaces; ignoring startup cwd cwd=/Users/takuyahirata/work/walkport
+2026-11-05T03:39:02.345400Z  INFO herdr::server::headless: client protocol socket listening path=/Users/takuyahirata/.config/herdr/herdr-client.sock
+2026-11-05T03:39:02.345459Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/Users/takuyahirata/.config/herdr/herdr.sock client_socket=/Users/takuyahirata/.config/herdr/herdr-client.sock
+2026-11-05T03:39:02.345722Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=18463
+2026-11-05T03:39:02.600280Z  INFO herdr::server::headless: client connected client_id=2 cols=179 rows=58 cell_width_px=16 cell_height_px=35 surface_active=true render_encoding=SemanticFrame
+2026-11-05T03:39:44.576818Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-11-05T03:39:44.578659Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:39:44.578694Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_tab = "prefix+1...9"; disabling binding
+2026-11-05T03:39:44.578703Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_workspace = "prefix+shift+1...9"; disabling binding
+2026-11-05T03:39:44.578754Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:39:44.578765Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_tab = "prefix+1...9"; disabling binding
+2026-11-05T03:39:44.578771Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_workspace = "prefix+shift+1...9"; disabling binding
+2026-11-05T03:39:44.578831Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:39:44.578841Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_tab = "prefix+1...9"; disabling binding
+2026-11-05T03:39:44.578846Z  WARN herdr::config::keybinds: config diagnostic invalid keybinding: keys.switch_workspace = "prefix+shift+1...9"; disabling binding
+2026-11-05T03:39:44.579077Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-11-05T03:41:12.767272Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-11-05T03:41:12.767533Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:41:12.767624Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:41:12.767700Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-05T03:41:12.767920Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-11-05T03:41:14.607348Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-11-05T03:41:14.607440Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-11-05T03:41:19.623959Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json backup_path=/Users/takuyahirata/.config/herdr/session-snapshots/session-000000000000000000001793850079612756000-18463-0.json
+2026-11-05T03:41:19.635352Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-05T03:41:26.506190Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-11-05T03:41:26.506329Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-11-05T03:41:31.520905Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-05T03:41:40.480898Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t3"
+2026-11-05T03:41:40.480948Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t3"
+2026-11-05T03:41:44.481592Z  INFO herdr::pane: agent changed pane=3 previous_agent=None agent=Some(Claude) process=claude pgid=Some(19869)
+2026-11-05T03:41:45.494924Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-05T03:41:50.550779Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-05T03:41:58.519879Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-11-05T03:41:58.520101Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-11-05T03:42:03.555599Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-05T03:46:45.975100Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-11-05T03:46:45.977022Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-11-05T03:46:46.962007Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t3"
+2026-11-05T03:46:46.962163Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t3"
+2026-11-05T03:46:51.977272Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-05T03:47:57.381758Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-11-05T03:47:57.381851Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-11-05T03:48:02.397111Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-05T03:48:52.680678Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-11-05T03:48:52.680769Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-11-05T03:48:53.494504Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t3"
+2026-11-05T03:48:53.494688Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t3"
+2026-11-05T03:48:58.509944Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-05T04:01:55.201154Z  INFO herdr::pane: agent changed pane=3 previous_agent=Some(Claude) agent=None pgid=Some(18466)
+2026-11-05T04:01:57.959727Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 130, signal: None }"
+2026-11-05T04:01:57.960345Z  INFO herdr::pane: pane session terminated pane=3 pid=18466 signal=Hangup
+2026-11-05T04:02:02.977320Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json backup_path=/Users/takuyahirata/.config/herdr/session-snapshots/session-000000000000000000001793851322966185000-18463-0.json
+2026-11-05T04:02:02.989901Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-05T04:02:03.999997Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 1, signal: None }"
+2026-11-05T04:02:04.000354Z  INFO herdr::pane: pane session terminated pane=2 pid=18465 signal=Hangup
+2026-11-05T04:02:07.832958Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 0, signal: None }"
+2026-11-05T04:02:07.833206Z  INFO herdr::pane: pane session terminated pane=1 pid=18464 signal=Hangup
+2026-11-05T04:02:07.833497Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=58 cols=131 scrollback_limit_bytes=10000000
+2026-11-05T04:02:07.839716Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=23449
+2026-11-05T04:02:07.839991Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w2" pane_id=4
+2026-11-05T04:02:07.840004Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-11-05T04:02:07.840013Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-05T04:02:12.863467Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-05T04:02:15.339525Z  INFO herdr::server::headless::lifecycle: server shutdown initiated reason=server.stop request from pid 23520 (herdr), parent pid 23449 (zsh)
+2026-11-05T04:02:15.392181Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-11-05T04:02:15.457832Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-05T04:02:15.457864Z  INFO herdr::server::headless: headless server exiting
+2026-11-05T04:02:15.458984Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=4 status="ExitStatus { code: 1, signal: None }"
+2026-11-05T04:02:15.483150Z  INFO herdr::pane: pane session terminated pane=4 pid=23449 signal=Hangup
+2026-11-05T04:02:15.483764Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=18463
