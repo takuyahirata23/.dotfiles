@@ -1,14 +1,10 @@
 return {
   'nvim-treesitter/nvim-treesitter',
+  branch = 'main',
+  lazy = false,
   build = ':TSUpdate',
-  opts = {
-    highlight = {
-      enable = true,
-      disable = { "markdown", "markdown_inline" },
-    },
-    indent = { enable = ture },
-    auto_install = true,
-    ensure_installed = {
+  config = function()
+    local parsers = {
       "javascript",
       "typescript",
       "elixir",
@@ -21,11 +17,19 @@ return {
       "sql",
       "rust",
       "css",
-      "gitignore"
+      "gitignore",
+      "markdown",
+      "markdown_inline",
     }
-  },
-  config = function(_, opts)
-    local configs = require("nvim-treesitter.configs")
-    configs.setup(opts)
-  end
+    require('nvim-treesitter').install(parsers)
+
+    -- Enable highlighting and indent for any filetype that has a parser
+    vim.api.nvim_create_autocmd('FileType', {
+      callback = function(args)
+        if pcall(vim.treesitter.start, args.buf) then
+          vim.bo[args.buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+        end
+      end,
+    })
+  end,
 }
