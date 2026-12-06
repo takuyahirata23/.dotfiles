@@ -28,3 +28,17 @@
 2026-11-05T03:41:12.768136Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
 2026-11-05T03:41:12.768256Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
 2026-11-05T04:02:15.342178Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=18462
+2026-11-25T10:56:54.245286Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T10:56:54.245520Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T10:56:54.246152Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=45465
+2026-11-25T10:56:54.246160Z  INFO herdr::client: connecting to server path=/Users/takuyahirata/.config/herdr/herdr-client.sock
+2026-11-25T10:56:54.454186Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-25T10:56:54.456254Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T02:46:54.537008Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=45465
+2026-11-26T12:43:23.202637Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T12:43:23.202729Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T12:43:23.203278Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=62874
+2026-11-26T12:43:23.203290Z  INFO herdr::client: connecting to server path=/Users/takuyahirata/.config/herdr/herdr-client.sock
+2026-11-26T12:43:23.433658Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-26T12:43:23.436249Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T22:59:34.406371Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=62874

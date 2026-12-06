@@ -185,3 +185,152 @@
 2026-11-05T04:02:15.458984Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=4 status="ExitStatus { code: 1, signal: None }"
 2026-11-05T04:02:15.483150Z  INFO herdr::pane: pane session terminated pane=4 pid=23449 signal=Hangup
 2026-11-05T04:02:15.483764Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=18463
+2026-11-25T10:56:54.141533Z  INFO herdr::server::headless::bootstrap: server using persistent user service context
+2026-11-25T10:56:54.141913Z  INFO herdr::platform::macos: raised server file descriptor soft limit previous=256 target=8192
+2026-11-25T10:56:54.142054Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T10:56:54.142238Z  INFO herdr::api::server: api server listening path=/Users/takuyahirata/.config/herdr/herdr.sock
+2026-11-25T10:56:54.143287Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T10:56:54.144537Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-25T10:56:54.147735Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=45467
+2026-11-25T10:56:54.148042Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=1
+2026-11-25T10:56:54.148130Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-11-25T10:56:54.179255Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T10:56:54.199858Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T10:56:54.199868Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T10:56:54.199945Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T10:56:54.199969Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T10:56:54.201022Z  INFO herdr::server::headless::bootstrap: restored session already has workspaces; ignoring startup cwd cwd=/Users/takuyahirata/work/micro_lens
+2026-11-25T10:56:54.201172Z  INFO herdr::server::headless: client protocol socket listening path=/Users/takuyahirata/.config/herdr/herdr-client.sock
+2026-11-25T10:56:54.201227Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/Users/takuyahirata/.config/herdr/herdr.sock client_socket=/Users/takuyahirata/.config/herdr/herdr-client.sock
+2026-11-25T10:56:54.201423Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=45466
+2026-11-25T10:56:54.454177Z  INFO herdr::server::headless: client connected client_id=2 cols=179 rows=58 cell_width_px=16 cell_height_px=35 surface_active=true render_encoding=SemanticFrame
+2026-11-25T10:57:10.845595Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=58 cols=210 scrollback_limit_bytes=10000000
+2026-11-25T10:57:10.848896Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=45776
+2026-11-25T10:57:10.849018Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-11-25T10:57:10.849030Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-11-25T10:57:15.863614Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json backup_path=/Users/takuyahirata/.config/herdr/session-snapshots/session-000000000000000000001795604235853570000-45466-0.json
+2026-11-25T10:57:15.876621Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-25T10:57:16.122199Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-25T10:57:16.122283Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-25T10:57:21.139955Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-25T11:26:54.210617Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T11:26:54.212226Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T11:56:54.269707Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T11:56:54.272197Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T12:26:54.289371Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T12:26:54.291457Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T12:56:54.254122Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T12:56:54.255887Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T13:26:54.215629Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T13:26:54.217808Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T13:56:54.174060Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T13:56:54.175965Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T15:59:36.497566Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T15:59:36.499933Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T16:29:36.410272Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T16:29:36.412306Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T16:59:36.393212Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T16:59:36.395151Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T17:29:36.399559Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T17:29:36.401513Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T19:11:16.880380Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T19:11:16.882240Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-25T23:58:25.877163Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T23:58:25.879540Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T00:28:25.865163Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T00:28:25.867750Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T00:58:25.911592Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T00:58:25.913762Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T02:21:34.744301Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T02:21:34.746417Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T02:46:54.534582Z  INFO herdr::server::headless::lifecycle: server shutdown initiated reason=server.stop request from pid 62438 (herdr), parent pid 45467 (zsh)
+2026-11-26T02:46:54.585292Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-11-26T02:46:54.650068Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json backup_path=/Users/takuyahirata/.config/herdr/session-snapshots/session-000000000000000000001795661214639329000-45466-0.json
+2026-11-26T02:46:54.660344Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-26T02:46:54.660365Z  INFO herdr::server::headless: headless server exiting
+2026-11-26T02:46:54.662016Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 1, signal: None }"
+2026-11-26T02:46:54.684403Z  INFO herdr::pane: pane session terminated pane=1 pid=45467 signal=Hangup
+2026-11-26T02:46:54.686068Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 1, signal: None }"
+2026-11-26T02:46:54.706946Z  INFO herdr::pane: pane session terminated pane=2 pid=45776 signal=Hangup
+2026-11-26T02:46:54.707813Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=45466
+2026-11-26T12:43:23.100693Z  INFO herdr::server::headless::bootstrap: server using persistent user service context
+2026-11-26T12:43:23.100880Z  INFO herdr::platform::macos: raised server file descriptor soft limit previous=256 target=8192
+2026-11-26T12:43:23.101170Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T12:43:23.101613Z  INFO herdr::api::server: api server listening path=/Users/takuyahirata/.config/herdr/herdr.sock
+2026-11-26T12:43:23.102597Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T12:43:23.104230Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-26T12:43:23.107529Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=62876
+2026-11-26T12:43:23.107910Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-26T12:43:23.109840Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=62877
+2026-11-26T12:43:23.109929Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=1
+2026-11-26T12:43:23.110007Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-11-26T12:43:23.141465Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T12:43:23.161167Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T12:43:23.161170Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T12:43:23.161268Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T12:43:23.161582Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T12:43:23.162987Z  INFO herdr::server::headless::bootstrap: restored session already has workspaces; ignoring startup cwd cwd=/Users/takuyahirata
+2026-11-26T12:43:23.163096Z  INFO herdr::server::headless: client protocol socket listening path=/Users/takuyahirata/.config/herdr/herdr-client.sock
+2026-11-26T12:43:23.163254Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/Users/takuyahirata/.config/herdr/herdr.sock client_socket=/Users/takuyahirata/.config/herdr/herdr-client.sock
+2026-11-26T12:43:23.163601Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=62875
+2026-11-26T12:43:23.433650Z  INFO herdr::server::headless: client connected client_id=2 cols=211 rows=58 cell_width_px=16 cell_height_px=35 surface_active=true render_encoding=SemanticFrame
+2026-11-26T12:43:53.148446Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-11-26T12:43:53.149462Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-11-26T12:43:58.179918Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json backup_path=/Users/takuyahirata/.config/herdr/session-snapshots/session-000000000000000000001795697038169508000-62875-0.json
+2026-11-26T12:43:58.180043Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-26T12:46:21.156104Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=58 cols=210 scrollback_limit_bytes=10000000
+2026-11-26T12:46:21.162804Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=63780
+2026-11-26T12:46:21.163207Z  INFO herdr::logging: tab renamed event="tab.rename" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t3"
+2026-11-26T12:46:21.163234Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t3"
+2026-11-26T12:46:25.739008Z  INFO herdr::pane: agent changed pane=3 previous_agent=None agent=Some(Claude) process=claude pgid=Some(63815)
+2026-11-26T12:46:26.181255Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-26T12:46:35.031081Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-26T12:50:09.407159Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-26T12:50:09.407337Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-26T12:50:14.423944Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-26T12:50:34.542330Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t3"
+2026-11-26T12:50:34.542494Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t3"
+2026-11-26T12:50:39.558469Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-26T12:51:14.663871Z  INFO herdr::pane: agent changed pane=3 previous_agent=Some(Claude) agent=None pgid=Some(63780)
+2026-11-26T12:51:19.373986Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-26T12:51:19.686483Z  INFO herdr::pane: agent changed pane=3 previous_agent=None agent=Some(Claude) process=claude pgid=Some(65072)
+2026-11-26T12:51:24.742175Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-26T12:51:58.163185Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-26T12:51:58.163354Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-26T12:52:03.177764Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-26T12:54:09.870136Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t3"
+2026-11-26T12:54:09.871419Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t3"
+2026-11-26T12:54:14.888774Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-26T12:54:34.997571Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-26T12:54:34.997737Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-26T12:54:40.015060Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-26T17:37:15.791147Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T17:37:15.793497Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T21:28:02.120067Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T21:28:02.122928Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T21:58:02.083767Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T21:58:02.085857Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T21:58:50.925523Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-11-26T21:58:50.925605Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-11-26T21:58:52.327563Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t3"
+2026-11-26T21:58:52.327710Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t3"
+2026-11-26T21:58:57.344062Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json backup_path=/Users/takuyahirata/.config/herdr/session-snapshots/session-000000000000000000001795730337333059000-62875-0.json
+2026-11-26T21:58:57.355166Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-26T22:28:02.112077Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T22:28:02.113032Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T22:58:02.092107Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T22:58:02.095015Z  WARN herdr::config::keybinds: config diagnostic navigate keybinding must not include prefix: keys.navigate_pane_down = "prefix+j"; disabling binding
+2026-11-26T22:59:22.505654Z  INFO herdr::pane: agent changed pane=3 previous_agent=Some(Claude) agent=None pgid=Some(63780)
+2026-11-26T22:59:27.220858Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json backup_path=/Users/takuyahirata/.config/herdr/session-snapshots/session-000000000000000000001795733967210878000-62875-0.json
+2026-11-26T22:59:27.231857Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-26T22:59:34.403980Z  INFO herdr::server::headless::lifecycle: server shutdown initiated reason=server.stop request from pid 73676 (herdr), parent pid 63780 (zsh)
+2026-11-26T22:59:34.457392Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-11-26T22:59:34.525698Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/takuyahirata/.config/herdr/session.json workspaces=1
+2026-11-26T22:59:34.525729Z  INFO herdr::server::headless: headless server exiting
+2026-11-26T22:59:34.527597Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 1, signal: None }"
+2026-11-26T22:59:34.551193Z  INFO herdr::pane: pane session terminated pane=2 pid=62877 signal=Hangup
+2026-11-26T22:59:34.552510Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 1, signal: None }"
+2026-11-26T22:59:34.576698Z  INFO herdr::pane: pane session terminated pane=3 pid=63780 signal=Hangup
+2026-11-26T22:59:34.577914Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 1, signal: None }"
+2026-11-26T22:59:34.602081Z  INFO herdr::pane: pane session terminated pane=1 pid=62876 signal=Hangup
+2026-11-26T22:59:34.602698Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=62875
